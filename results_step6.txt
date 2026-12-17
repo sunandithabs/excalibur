@@ -1,0 +1,51 @@
+F1 by calibration ambient, k=1
+budget                                            0.0    0.3    0.5
+cfg        amb                                                     
+cusum-std  ambient_dyno_drive_basic_long        0.600  0.600  0.601
+           ambient_dyno_drive_winter            0.484  0.500  0.528
+           ambient_dyno_reverse                 0.636  0.635  0.636
+           ambient_highway_street_driving_long  0.600  0.600  0.601
+cusum-trim ambient_dyno_drive_basic_long        0.612  0.612  0.609
+           ambient_dyno_drive_winter            0.539  0.562  0.593
+           ambient_dyno_reverse                 0.640  0.640  0.640
+           ambient_highway_street_driving_long  0.608  0.608  0.611
+ewma-std   ambient_dyno_drive_basic_long        0.242  0.196  0.178
+           ambient_dyno_drive_winter            0.107  0.060  0.050
+           ambient_dyno_reverse                 0.269  0.165  0.154
+           ambient_highway_street_driving_long  0.270  0.228  0.223
+ewma-trim  ambient_dyno_drive_basic_long        0.625  0.603  0.504
+           ambient_dyno_drive_winter            0.156  0.121  0.114
+           ambient_dyno_reverse                 0.386  0.318  0.305
+           ambient_highway_street_driving_long  0.619  0.413  0.364
+paired F1 change vs clean, mean [95% ci over files]
+cusum-std 1 0.3 +0.004 [+0.002,+0.005]
+cusum-std 1 0.5 +0.012 [+0.008,+0.015]
+cusum-std 2 0.3 -0.041 [-0.053,-0.028]
+cusum-std 2 0.5 -0.026 [-0.035,-0.017]
+cusum-trim 1 0.3 +0.006 [+0.004,+0.007]
+cusum-trim 1 0.5 +0.014 [+0.007,+0.020]
+cusum-trim 2 0.3 -0.012 [-0.016,-0.009]
+cusum-trim 2 0.5 -0.022 [-0.032,-0.013]
+ewma-std 1 0.3 -0.060 [-0.071,-0.050]
+ewma-std 1 0.5 -0.071 [-0.082,-0.061]
+ewma-std 2 0.3 -0.159 [-0.181,-0.140]
+ewma-std 2 0.5 -0.171 [-0.194,-0.151]
+ewma-trim 1 0.3 -0.083 [-0.104,-0.059]
+ewma-trim 1 0.5 -0.125 [-0.155,-0.091]
+ewma-trim 2 0.3 -0.291 [-0.342,-0.231]
+ewma-trim 2 0.5 -0.319 [-0.375,-0.259]
+F1 by window (0=full), k=1, budget 0.5 vs 0
+budget             0.0    0.5
+cfg        win               
+cusum-std  0     0.580  0.592
+           200   0.580  0.591
+           1000  0.581  0.592
+cusum-trim 0     0.600  0.613
+           200   0.599  0.611
+           1000  0.598  0.610
+ewma-std   0     0.222  0.151
+           200   0.243  0.172
+           1000  0.231  0.162
+ewma-trim  0     0.447  0.322
+           200   0.452  0.345
+           1000  0.444  0.329

@@ -4,6 +4,10 @@ code for "excalibur: a lifecycle threat model for adaptive can intrusion detecti
 
 an attacker who controls can timing during calibration can poison the baseline an adaptive ids learns. this repo measures what that costs in detection on the road dataset.
 
+## history
+
+the original code for the first version of the paper was lost. this repo is a rebuild from the paper's method, extended with a harm test on labeled attacks, a second detector, defenses and statistics. the shift values from table ii reproduce. the early-window flag counts do not.
+
 ## setup
 
     python -m venv .venv && . .venv/bin/activate
